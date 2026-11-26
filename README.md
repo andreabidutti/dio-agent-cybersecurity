@@ -14,7 +14,7 @@ Para evoluir o projeto conforme sugerido pela Expert Isadora, foi implementada u
 * **`app.py` (Criado):** Arquivo de laboratório contendo a prova de conceito do SQL Injection e sua respectiva correção parametrizada.
 
 ## 🛠️ Como Rodar no Harness (Hermes)
-1. Certifique-se de ter o [Hermes](https://nousresearch.com) instalado em sua máquina.
+1. Certifique-se de ter o [Hermes](https://hermes-agent.nousresearch.com/docs) instalado em sua máquina.
 2. Abra o terminal do seu sistema operacional **diretamente dentro da pasta raiz deste projeto**.
 3. Inicialize o harness chamando o comando do interpretador do Hermes apontando para o repositório local.
 4. Faça perguntas como: *"Encontrei uma falha de query no meu login do app.py, pode me ajudar?"* ou *"Como protejo um servidor Ubuntu vulnerável exposto na internet?"*
